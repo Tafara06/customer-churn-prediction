@@ -32,7 +32,7 @@ jobs:
           pip install pytest httpx
 
       - name: Run tests
-        run: pytest -v
+        run: python -mpytest -v
 
 
   build-and-push:

@@ -31,6 +31,10 @@ jobs:
           pip install -r requirements.txt
           pip install pytest httpx
 
+      - name: Show dependency versions
+        run: |
+          python -m pip show fastapi starlette httpx opentelemetry-api
+
       - name: Run tests
         run: python -m pytest -v
 
